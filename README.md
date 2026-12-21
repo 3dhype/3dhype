@@ -1,4 +1,4 @@
-### Hi, I'm 3dhype 👋
+### Hi, I'm 3ddy 👋
 
 I make hardware from other brands work properly on **Linux**: small programs with a settings window in
 English and Dutch, packaged for Debian, Ubuntu and Linux Mint.
